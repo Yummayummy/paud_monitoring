@@ -1,0 +1,5 @@
+BAT BERHASIL DIJALANKAN 
+PHP 8.3.30 (cli) (built: Jan 13 2026 22:50:40) (ZTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.30, Copyright (c) Zend Technologies
+EXIT CODE: 0 

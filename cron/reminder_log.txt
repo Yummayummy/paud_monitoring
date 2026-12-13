@@ -1,0 +1,86 @@
+PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'paud_monitoring.pengaturan_whatsapp' doesn't exist in C:\laragon\www\paud-monitoring\cron\reminder_whatsapp.php:125
+Stack trace:
+#0 C:\laragon\www\paud-monitoring\cron\reminder_whatsapp.php(125): mysqli->query('\r\n    SELECT ja...')
+#1 {main}
+  thrown in C:\laragon\www\paud-monitoring\cron\reminder_whatsapp.php on line 125
+
+Fatal error: Uncaught mysqli_sql_exception: Table 'paud_monitoring.pengaturan_whatsapp' doesn't exist in C:\laragon\www\paud-monitoring\cron\reminder_whatsapp.php:125
+Stack trace:
+#0 C:\laragon\www\paud-monitoring\cron\reminder_whatsapp.php(125): mysqli->query('\r\n    SELECT ja...')
+#1 {main}
+  thrown in C:\laragon\www\paud-monitoring\cron\reminder_whatsapp.php on line 125
+PHP Fatal error:  Uncaught mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\laragon\www\paud-monitoring\config\database.php:7
+Stack trace:
+#0 C:\laragon\www\paud-monitoring\config\database.php(7): mysqli_connect('localhost', 'root', Object(SensitiveParameterValue), 'paud_monitoring')
+#1 C:\laragon\www\paud-monitoring\cron\reminder_whatsapp.php(120): require('C:\\laragon\\www\\...')
+#2 {main}
+  thrown in C:\laragon\www\paud-monitoring\config\database.php on line 7
+
+Fatal error: Uncaught mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\laragon\www\paud-monitoring\config\database.php:7
+Stack trace:
+#0 C:\laragon\www\paud-monitoring\config\database.php(7): mysqli_connect('localhost', 'root', Object(SensitiveParameterValue), 'paud_monitoring')
+#1 C:\laragon\www\paud-monitoring\cron\reminder_whatsapp.php(120): require('C:\\laragon\\www\\...')
+#2 {main}
+  thrown in C:\laragon\www\paud-monitoring\config\database.php on line 7
+Tanggal pemeriksaan: 2026-12-06
+Jumlah orang tua: 3
+
+TERKIRIM: Budi Santoso - paimo sujiantio
+TERKIRIM: paimon - listiyanti
+TERKIRIM: Lina Nurhaliza - karman sudjati
+
+Pemeriksaan reminder selesai.
+Tanggal pemeriksaan: 2026-12-09
+Jumlah orang tua: 4
+
+TERKIRIM: Budi Santoso - Raditya
+TERKIRIM: paimon - listiyanti
+TERKIRIM: Lina Nurhaliza - karman sudjati
+TERKIRIM: Airlangga - rere
+
+Pemeriksaan reminder selesai.
+Tanggal pemeriksaan: 2026-12-10
+Jumlah orang tua: 4
+
+TERKIRIM: Budi Santoso - Raditya
+TERKIRIM: paimon - listiyanti
+TERKIRIM: Lina Nurhaliza - karman sudjati
+TERKIRIM: Airlangga - rere
+
+Pemeriksaan reminder selesai.
+Pengingat hari ini sudah dijalankan.
+PHP Fatal error:  Uncaught mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\paud-monitoring\config\database.php:7
+Stack trace:
+#0 C:\xampp\htdocs\paud-monitoring\config\database.php(7): mysqli_connect('localhost', 'root', '', 'paud_monitoring')
+#1 C:\xampp\htdocs\paud-monitoring\cron\reminder_whatsapp.php(165): require('C:\\xampp\\htdocs...')
+#2 {main}
+  thrown in C:\xampp\htdocs\paud-monitoring\config\database.php on line 7
+
+Fatal error: Uncaught mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\paud-monitoring\config\database.php:7
+Stack trace:
+#0 C:\xampp\htdocs\paud-monitoring\config\database.php(7): mysqli_connect('localhost', 'root', '', 'paud_monitoring')
+#1 C:\xampp\htdocs\paud-monitoring\cron\reminder_whatsapp.php(165): require('C:\\xampp\\htdocs...')
+#2 {main}
+  thrown in C:\xampp\htdocs\paud-monitoring\config\database.php on line 7
+PHP Fatal error:  Uncaught mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\paud-monitoring\config\database.php:7
+Stack trace:
+#0 C:\xampp\htdocs\paud-monitoring\config\database.php(7): mysqli_connect('localhost', 'root', '', 'paud_monitoring')
+#1 C:\xampp\htdocs\paud-monitoring\cron\reminder_whatsapp.php(165): require('C:\\xampp\\htdocs...')
+#2 {main}
+  thrown in C:\xampp\htdocs\paud-monitoring\config\database.php on line 7
+
+Fatal error: Uncaught mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\paud-monitoring\config\database.php:7
+Stack trace:
+#0 C:\xampp\htdocs\paud-monitoring\config\database.php(7): mysqli_connect('localhost', 'root', '', 'paud_monitoring')
+#1 C:\xampp\htdocs\paud-monitoring\cron\reminder_whatsapp.php(165): require('C:\\xampp\\htdocs...')
+#2 {main}
+  thrown in C:\xampp\htdocs\paud-monitoring\config\database.php on line 7
+Tanggal pemeriksaan: 2026-12-13
+Jumlah orang tua: 4
+
+TERKIRIM: Budi Santoso - Raditya
+TERKIRIM: paimon - listiyanti
+TERKIRIM: Lina Nurhaliza - karman sudjati
+TERKIRIM: tono - rere
+
+Pemeriksaan reminder selesai.

@@ -1,0 +1,9 @@
+cara menjalankan reminder whatsapp = 
+
+buka folder paud_monitoring di xampp = xampp >> htdocs >> paud_monitoring
+
+lalu shift + klik kanan di area mana saja, pilih open windows powershell
+
+jika powershell sudah terbuka, masukin ini = C:\xampp\php\php.exe cron\reminder_whatsapp.php --mode=force --target=08xxxxxxxxxx
+
+misal mau ganti nomor pengetes an? tinggal ganti nomor pada target nya
